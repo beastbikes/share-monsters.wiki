@@ -1,1 +1,1 @@
-Android Sidebar
+Android
