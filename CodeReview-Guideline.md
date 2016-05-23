@@ -33,4 +33,4 @@
 
 ### 参考链接
 
-[链接1](http://blog.fogcreek.com/increase-defect-detection-with-our-code-review-checklist-example/)
+[程序员必备CodeReview清单](http://blog.fogcreek.com/increase-defect-detection-with-our-code-review-checklist-example/)
