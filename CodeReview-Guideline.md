@@ -28,3 +28,8 @@
 - CodeReview前要使用Checklist，逐项检查
 - 保持积极正向的CodeReview心态
 - 保持轻量级CodeReview
+- 不断优化Checklist
+
+
+---
+[参考链接](http://blog.fogcreek.com/increase-defect-detection-with-our-code-review-checklist-example/)
