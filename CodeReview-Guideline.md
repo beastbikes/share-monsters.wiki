@@ -33,5 +33,5 @@
 
 ### 参考链接
 
-[程序员必备CodeReview清单](http://blog.fogcreek.com/increase-defect-detection-with-our-code-review-checklist-example/)
-[Best Practices For Code Review](https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/)
+* [程序员必备CodeReview清单](http://blog.fogcreek.com/increase-defect-detection-with-our-code-review-checklist-example/)
+* [Best Practices For Code Review](https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/)
