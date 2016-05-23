@@ -8,6 +8,6 @@ Welcome to the SpeedX Code Review wiki!
 
 ## Back-End
 
-## 工具篇
+## Tools & etc.
 
-## 其他
+## Others
